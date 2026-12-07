@@ -331,7 +331,7 @@
           display: flex;
           align-items: center;
           justify-content: center;
-          background: #007bff;/**/
+          background: none;/**/
           color: white;
           padding: 2px 20px;
           font-size: 1.2rem;
@@ -341,7 +341,7 @@
           margin: auto;
           transition: background 0.3s ease;
           gap: 10px;
-          box-shadow: 4px 4px 8px 1px #000000;
+          box-shadow: 0px 0px 4px 2px rgb(201, 95, 24);
         }
         .btn-ligar img {
           width: 35px; height: 35px;
@@ -373,7 +373,7 @@
           /*filter: invert(40%) sepia(94%) saturate(624%) hue-rotate(348deg) brightness(103%) contrast(91%);*/
         }
 
-        .btn-ligar:hover {background: #0060c6; }
+        .btn-ligar:hover {background: rgb(201, 95, 24); }
         .btn-whatsapp:hover { background: #008d34; }
         h5 { color: #ffffff; border-left: 5px solid rgb(201, 95, 24); padding-left: 10px; font-size: 1.2rem; }
         ul { list-style: none; padding-left: 0;}
@@ -560,7 +560,6 @@
           .lightbox img { max-width: 95%; max-height: 70%; }
           .prev, .next, .close-btn { width: 50px; height: 50px; font-size: 2rem; line-height: 50px; }
           .close-btn { top: 10px; right: 10px; }
-          /*.Eletricista { width: 85%; }*/
           .container1 { height: 900px;}
           .container1::before { background-size: cover; background-position: 50% 230px; background-image: linear-gradient(to bottom, #3a3a3a 19%, transparent 30%), url('imagens/Instalação\ de\ motor\ elétrico\ em\ caxias\ do\ sul.jpeg'); }
         }
@@ -570,8 +569,7 @@
           .header-visual h1, h2, h3 { font-size: 1.2rem; }*/
           .header-visual { flex-direction: column; align-items: center; width: auto; text-align: center; padding: 0rem 0rem 0rem 0rem;}
           .header-visual::before {background-size: cover;}
-          /*.Eletricista { width: 300px; }
-          .header-text span::before{ background-size: 535px; background-position: 50% 85%; 
+          /*.header-text span::before{ background-size: 535px; background-position: 50% 85%; 
           background-image: linear-gradient(to bottom, transparent -1500%, #3a3a3a 210%), url('https://lh3.googleusercontent.com/p/AF1QipOj9smTdUvR5OXaBahUkMoezOFpxKi_cvnFf0dp=s1360-w1360-h1020');}
           .header-text span::after{ background: white;}*/
           .container { padding: .3rem; margin: .5rem; }
@@ -1069,7 +1067,7 @@
         </script>
         <!--........................-->
       </header>
-      <header class="header-menu">
+      <header class="header-menu"  id="oferta">
         <nav class="desktop-nav">
           <a href="index.html">Início</a>
           <!-- Menu com opções internas -->
@@ -1088,10 +1086,9 @@
       </header>
 
 
-
-
       <div class="container">
-        <h4>Plantão Técnico Emergencial.</h4>
+        <h4>Plantão Técnico Emergencial:</h4>
+        
         <div class="dual-section">
           <a href="https://wa.me/5554991878144?text=Olá,+estou+com+um+problema+elétrico+e+preciso+de+ajuda+agora." class="btn-whatsapp">
             <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> Atendimento agora.
@@ -1101,6 +1098,34 @@
             alt="ligar"> 54991878144
           </a>
         </div>
+
+        <center>
+          <h5>
+            Diagnóstico, Reparo Emergencial + Revisão:</br>
+          </h5>
+
+          <div style="max-width: 400px; text-align: left;">
+            <a>
+              ✅️ Deslocamento técnico até o local.</br>
+              ✅️ Diagnóstico com instrumentos de medição.</br>
+              ✅️ Mão de obra de correção dos defeitos identificados.</br>
+              ✅️ Revisão de outros circuitos da residência.</br>
+            </a>
+          </div>
+          <a>Material não incluso.</a></br>
+          
+          <a style="color: #ff9239;">30% de desconto para elétrica residencial.</a></br>
+          <a>DE:
+            <s>R$ 600,00</s></br>
+          </a>
+        
+          <b style="font-size: 1.4rem; color: #ff9239;">POR: R$420,00</b></br>
+          <b>
+            Restabelecimento do circuito atendido.</br>
+            GARANTIA de 90 dias nas correções.</br>
+          </b>
+          <a>Válido para Caxias do Sul e Farroupilha.</a></br>
+        </center>
       </div>  
 
       <div class="container">

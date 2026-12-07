@@ -336,7 +336,7 @@
           margin-bottom: 10px;
         }
 
-        .btn-ligar {
+        .btn-desconto {
           height: 55px;
           max-width: 300px;
           text-align: center;
@@ -344,7 +344,7 @@
           display: flex;
           align-items: center;
           justify-content: center;
-          background: #007bff;/**/
+          background: none;/**/
           color: white;
           padding: 2px 20px;
           font-size: 1.2rem;
@@ -354,9 +354,9 @@
           margin: auto;
           transition: background 0.3s ease;
           gap: 10px;
-          box-shadow: 4px 4px 8px 1px #000000;
+          box-shadow: 0px 0px 4px 2px rgb(201, 95, 24);
         }
-        .btn-ligar img {
+        .btn-desconto img {
           width: 35px; height: 35px;
           filter: invert(40%) sepia(94%) saturate(624%) hue-rotate(348deg) brightness(103%) contrast(91%);
         }
@@ -386,7 +386,7 @@
           /*filter: invert(40%) sepia(94%) saturate(624%) hue-rotate(348deg) brightness(103%) contrast(91%);*/
         }
 
-        .btn-ligar:hover {background: #0060c6; }
+        .btn-desconto:hover {background: rgb(201, 95, 24); }
         .btn-whatsapp:hover { background: #008d34; }
         h5 { color: #ffffff; border-left: 5px solid rgb(201, 95, 24); padding-left: 10px; font-size: 1.2rem; }
         ul { list-style: none; padding-left: 0;}
@@ -1094,16 +1094,23 @@
           <!--<a href="contato.html">Contato</a> -->
         </nav>
       </header>
-  
+      
       <div class="container">
         <h4>🏠Elétrica Residencial:</h4>
         <div class="dual-section">
           <div class="container2">
             <h5>🔧 Serviço Técnico Emergencial.</h5>
+            
+            <a href="../index.html#oferta"
+              class="btn-desconto"> Condições de atendimento.
+            </a>
+
+            <!-- Botão de WhatsApp 
             <a href="https://wa.me/5554991878144?text=Olá,+estou+com+um+problema+elétrico+e+preciso+de+atendimento+técnico+emergencial."
               class="btn-whatsapp">
               <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WhatsApp"> Atendimento agora.
-            </a>
+            </a>-->
+
             <ul>
               <li>Correção de Quedas de Energia. </li>
               <li>Manutenção de Quadro de Disjuntores. </li>
@@ -1114,7 +1121,7 @@
               <li>Inspeção Térmica de Circuitos. </li>
             </ul>
           </div>
-      
+          
           <div class="container2">
             <h5>🚀 Valorize o Imóvel com Melhorias!</h5>
             <a href="https://wa.me/5554991878144?text=Olá,+preciso+de+atendimento+para+fazer+melhorias+na+parte+elétrica+do+meu+imóvel."
