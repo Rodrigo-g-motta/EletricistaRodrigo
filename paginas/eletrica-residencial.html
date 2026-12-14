@@ -1280,12 +1280,15 @@
         window.addEventListener('scroll', () => {
           const botao = document.querySelector('.floating-buttons');
           // Se rolar mais de 300px para baixo, mostra o botão
-          if (window.scrollY > 300) {
+          /*if (window.scrollY > 300) {
             botao.classList.add('ativo');
           } else {
             botao.classList.remove('ativo');
-          }
+          }*/
         });
+        /* Aciona direto os botões flutuantes*/
+        const botao = document.querySelector('.floating-buttons');
+        botao.classList.add('ativo');
 
       </script>
     </body>
