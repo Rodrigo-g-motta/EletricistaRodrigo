@@ -156,16 +156,18 @@
           z-index: 3; /* garante que a tag <img> fique acima das camadas */
         }
 
-        /*.header-text{
-          flex: 1;
+        .header-text{
+          margin-left: 4rem;
+          /*flex: 1;
           font-weight: bold;
           color: #ffffff;
          -webkit-text-stroke-width: 0.5px;
          -webkit-text-stroke-color: rgb(0, 0, 0);
-          z-index: 4;
-        }*/
+          z-index: 4;*/
+        }
 
         .header-text span{
+          
           position: relative;
           overflow: hidden;
           display: block;
@@ -535,7 +537,7 @@
           /*radial-gradient(circle at top,transparent 2%, #853500 100%);*/
           /*linear-gradient(to top, #3a3a3a 33%, transparent 87%)*/
           .header-visual img { margin: 0 0 10px 0; width: 25rem; height: auto; }
-          .header-text { -webkit-text-stroke-width: 0px; }
+          .header-text { -webkit-text-stroke-width: 0px; margin-left: 0px; }
           .header-visual h1, h2, h3 { font-size: 1.5rem; }
           .header-visual p { font-size: 1rem; }
           .container h4 { font-size: 1.2rem; text-align: center; border-left: none;}
@@ -913,7 +915,20 @@
       <!-- End Google Tag Manager (noscript) -->
                   
       <header class="header-visual">
+        
         <img src="imagens/Emblema Metálico 3.9 Eletricista Rodrigo.png" class="Eletricista" alt="Eletricista Rodrigo" fetchpriority="high" width="1062" height="1062" sizes="(max-width: 1062px) 1062px, 1062px" >
+        
+        <div
+          style="display: flex; align-items: center; gap: 12px; background: #0f172a90; color: #FFFFFF; padding: 10px 18px; border-radius: 8px; border-left: 5px solid #ffbb00; font-family: Arial, sans-serif; box-shadow: 0 4px 6px rgba(0,0,0,0.1); z-index: 2; position: inherit;">
+          <span style="font-size: 28px; font-weight: 900; color: #ff9239; line-height: 1;"><span id="experiencia"></span>+</span>
+          <div style="display: flex; flex-direction: column; line-height: 1.2;">
+            <span
+              style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: #94A3B8; font-weight: bold;">Anos
+              de</span>
+            <span
+              style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; font-weight: bold;">Experiência</span>
+          </div>
+        </div>
         <div class="header-text">
           <span>
             <h1>Eletricista em Caxias do Sul | 24h</h1>
@@ -922,7 +937,7 @@
             <!--<p>Técnico em Automação Industrial</p>-->
           </span>
         </div>
-
+        
         <!--........................-->
         
 
@@ -1334,6 +1349,9 @@
         const data = new Date();
         const ano = data.getFullYear();
         document.getElementById("ano-atual").textContent = ano;
+        const exp = data.getFullYear() - 2007;
+        document.getElementById("experiencia").textContent = exp;
+
       </script>
 
       <script>

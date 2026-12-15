@@ -1096,7 +1096,7 @@
           <b>Atendimento 24 horas em Caxias do Sul.</b><br>
           <b>Profissional da área da eletricidade que atua em residências,
             comércios e indústrias.</b><br>
-          <b>Técnico em Automação Industrial e Eletricista de Manutenção com mais de 15 anos de experiência.</b><br>
+          <b>Técnico em Automação Industrial e Eletricista de Manutenção com grande vivência na área.</b><br>
         </div>
 
         <div class="dual-section">
@@ -1104,7 +1104,7 @@
             <section id="sobre">
               <h5>👷🏻‍♂️ Características do Profissional</h5>
               <p>Profissional devidamente qualificado.</p>
-              <p>Mais de 15 anos de experiência.</p>
+              <p>Mais de <span id="experiencia"></span> anos de experiência.</p>
               <p>Atendimento em toda Caxias e região.</p>
               <p>Serviço garantido, seguro e efetivo.</p>
               <p>Pagamento via Pix ou Dinheiro logo após finalizar o atendimento.</p>
@@ -1135,6 +1135,8 @@
         const data = new Date();
         const ano = data.getFullYear();
         document.getElementById("ano-atual").textContent = ano;
+        const exp = data.getFullYear() - 2007;
+        document.getElementById("experiencia").textContent = exp;
       </script>
 
       <script>
