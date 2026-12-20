@@ -557,7 +557,25 @@
           background-repeat: no-repeat;
           background-position: center;
         }
-        .call-float { background-color: #007bff; }
+        .call-float {
+          position: relative;
+          background-color: #8d470d;
+          border: 2px solid #ff9239;
+        }
+        .call-float::before {
+          content: "";
+          position: absolute;
+          inset: 0;
+          background-color: #ff9239;
+          -webkit-mask-image: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Feather-communication-phone-call.svg/1920px-Feather-communication-phone-call.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail');
+          mask-image: url('https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Feather-communication-phone-call.svg/1920px-Feather-communication-phone-call.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail');
+          -webkit-mask-size: 55%;
+          mask-size: 55%;
+          -webkit-mask-repeat: no-repeat;
+          mask-repeat: no-repeat;
+          -webkit-mask-position: center;
+          mask-position: center;
+        }
 
         /* Responsivo */
         @media (max-width: 1024px) {
@@ -1174,7 +1192,7 @@
       <!-- Botões flutuantes -->
       <div class="floating-buttons">
         <a href="https://wa.me/5554991878144?text=Olá,+preciso+de+um+atendimento+elétrico+urgente." class="whatsapp-float" title="Chamar no WhatsApp"></a>
-        <a href="tel:+5554991878144" class="call-float" title="Ligar agora">📞</a>
+        <a href="tel:+5554991878144" class="call-float" title="Ligar agora"></a>
       </div>
 
       <footer>
